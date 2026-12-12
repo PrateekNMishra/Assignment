@@ -1,0 +1,15 @@
+2026-12-11 17:03:07,257 | INFO     | pipeline | ======================================================================
+2026-12-11 17:03:07,257 | INFO     | pipeline | NEW RUN | log file: D:\asm\log\pipeline_log_20261211_170307.log
+2026-12-11 17:03:08,151 | INFO     | pipeline | === Part 1: Load raw data ===
+2026-12-11 17:03:08,152 | WARNING  | pipeline.extract | SKIPPED: D:\asm\data\input\archive\online_retail_II.csv already exists in archive - nothing new to process (use --force to re-process).
+2026-12-11 17:03:08,152 | INFO     | pipeline | Skipping Part 2 and Part 3 - source file was already processed (see archive/).
+2026-12-11 17:03:08,722 | INFO     | pipeline | === Part 4: Starting API on http://127.0.0.1:8000 (docs: /docs) ===
+2026-12-11 17:03:08,753 | INFO     | uvicorn.error | Started server process [26564]
+2026-12-11 17:03:08,754 | INFO     | uvicorn.error | Waiting for application startup.
+2026-12-11 17:03:08,756 | INFO     | uvicorn.error | Application startup complete.
+2026-12-11 17:03:08,756 | INFO     | uvicorn.error | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-11 17:03:23,177 | INFO     | uvicorn.error | Shutting down
+2026-12-11 17:03:23,287 | INFO     | uvicorn.error | Waiting for application shutdown.
+2026-12-11 17:03:23,288 | INFO     | uvicorn.error | Application shutdown complete.
+2026-12-11 17:03:23,289 | INFO     | uvicorn.error | Finished server process [26564]
+2026-12-11 17:03:23,293 | INFO     | pipeline | API stopped.

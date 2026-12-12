@@ -1,0 +1,12 @@
+2026-12-11 16:04:57,328 | INFO     | pipeline | ======================================================================
+2026-12-11 16:04:57,329 | INFO     | pipeline | NEW RUN | log file: D:\asm\log\pipeline_log_20261211_160457.log
+2026-12-11 16:04:58,050 | INFO     | pipeline | === Part 4: Starting API on http://127.0.0.1:8000 (docs: /docs) ===
+2026-12-11 16:04:58,073 | INFO     | uvicorn.error | Started server process [27088]
+2026-12-11 16:04:58,073 | INFO     | uvicorn.error | Waiting for application startup.
+2026-12-11 16:04:58,074 | INFO     | uvicorn.error | Application startup complete.
+2026-12-11 16:04:58,076 | INFO     | uvicorn.error | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-11 16:22:59,932 | INFO     | uvicorn.error | Shutting down
+2026-12-11 16:23:00,048 | INFO     | uvicorn.error | Waiting for application shutdown.
+2026-12-11 16:23:00,051 | INFO     | uvicorn.error | Application shutdown complete.
+2026-12-11 16:23:00,052 | INFO     | uvicorn.error | Finished server process [27088]
+2026-12-11 16:23:00,055 | INFO     | pipeline | API stopped.

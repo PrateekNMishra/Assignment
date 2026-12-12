@@ -1,0 +1,6 @@
+Invoice,StockCode,Description,Quantity,InvoiceDate,Price,Country,row_number,is_cancellation,is_stock_writeoff,is_identified_customer,customer_id,stock_code_clean,non_product_reason,is_non_product,reject_reason
+A506401,B,Adjust bad debt,1,2010-04-29 13:36:00,-53594.36,United Kingdom,179405,False,False,False,Not Identified Customer,B,,False,negative price
+A516228,B,Adjust bad debt,1,2010-07-19 11:24:00,-44031.79,United Kingdom,276276,False,False,False,Not Identified Customer,B,,False,negative price
+A528059,B,Adjust bad debt,1,2010-10-20 12:04:00,-38925.87,United Kingdom,403474,False,False,False,Not Identified Customer,B,,False,negative price
+A563186,B,Adjust bad debt,1,2011-08-12 14:51:00,-11062.06,United Kingdom,825446,False,False,False,Not Identified Customer,B,,False,negative price
+A563187,B,Adjust bad debt,1,2011-08-12 14:52:00,-11062.06,United Kingdom,825447,False,False,False,Not Identified Customer,B,,False,negative price

@@ -1,0 +1,96 @@
+2026-12-12 23:30:37,958 | INFO     | pipeline | ======================================================================
+2026-12-12 23:30:37,967 | INFO     | pipeline | NEW RUN | log file: C:\Users\5223 cew\Downloads\asm\asm\log\pipeline_log_20261212_233037.log
+2026-12-12 23:30:43,842 | INFO     | pipeline | === Part 1: Load raw data ===
+2026-12-12 23:30:43,845 | INFO     | pipeline.extract | Directory ready: C:\Users\5223 cew\Downloads\asm\asm\data\raw
+2026-12-12 23:30:43,847 | INFO     | pipeline.extract | Reading source file: C:\Users\5223 cew\Downloads\asm\asm\data\input\online_retail_II.csv
+2026-12-12 23:30:46,176 | INFO     | pipeline.extract | Source rows: 1,067,371, columns: ['Invoice', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'Price', 'Customer ID', 'Country']
+2026-12-12 23:30:52,138 | INFO     | pipeline.extract | Raw file written: C:\Users\5223 cew\Downloads\asm\asm\data\raw\online_retail_data_20261212.csv
+2026-12-12 23:30:52,144 | INFO     | pipeline.extract | Source file moved to archive: C:\Users\5223 cew\Downloads\asm\asm\data\input\archive\online_retail_II.csv
+2026-12-12 23:30:52,198 | INFO     | pipeline | === Part 2: Clean & Validate Data ===
+2026-12-12 23:30:52,199 | INFO     | pipeline.clean | Cleaning process start for C:\Users\5223 cew\Downloads\asm\asm\data\raw\online_retail_data_20261212.csv
+2026-12-12 23:30:52,201 | INFO     | pipeline.clean | Clean and stats directories ready
+2026-12-12 23:30:52,202 | INFO     | pipeline.clean | Raw Load data Reading
+2026-12-12 23:30:56,986 | INFO     | pipeline.clean | Rows loaded: 1,067,371
+2026-12-12 23:30:56,987 | INFO     | pipeline.clean | Duplicates Extraction Start
+2026-12-12 23:31:00,764 | INFO     | pipeline.clean | Exact duplicates removed: 34335 (audit: C:\Users\5223 cew\Downloads\asm\asm\data/stats/audit_removed_duplicates.csv)
+2026-12-12 23:31:00,764 | INFO     | pipeline.clean | Cancellations vs Stock write-offs Start
+2026-12-12 23:31:02,156 | INFO     | pipeline.clean | Blank Customer Id Identification Start
+2026-12-12 23:31:04,020 | INFO     | pipeline.clean | Non-Product Codes Process Start
+2026-12-12 23:31:05,013 | INFO     | pipeline.clean | Price Identification Start
+2026-12-12 23:31:06,623 | INFO     | pipeline.clean | Negative-price rows rejected: 5 (file: C:\Users\5223 cew\Downloads\asm\asm\data/stats/rejects_negative_price.csv)
+2026-12-12 23:31:07,865 | INFO     | pipeline.clean | Convert to dollars Start
+2026-12-12 23:31:10,883 | INFO     | pipeline.clean | Country / Region mapping Start
+2026-12-12 23:31:16,668 | INFO     | pipeline.clean | Final Cleaning and Validation Start
+2026-12-12 23:31:43,925 | INFO     | pipeline.clean | Clean file written: C:\Users\5223 cew\Downloads\asm\asm\data/clean/retail_clean.csv
+2026-12-12 23:31:43,929 | INFO     | pipeline.clean |   stat rows_loaded                        = 1067371
+2026-12-12 23:31:43,930 | INFO     | pipeline.clean |   stat duplicates_removed                 = 34335
+2026-12-12 23:31:43,931 | INFO     | pipeline.clean |   stat cancellation_rows                  = 19104
+2026-12-12 23:31:43,931 | INFO     | pipeline.clean |   stat cancellation_with_negative_qty     = 19103
+2026-12-12 23:31:43,932 | INFO     | pipeline.clean |   stat cancellation_with_positive_qty     = 1
+2026-12-12 23:31:43,932 | INFO     | pipeline.clean |   stat stock_writeoff_rows                = 3393
+2026-12-12 23:31:43,932 | INFO     | pipeline.clean |   stat negative_qty_total                 = 22496
+2026-12-12 23:31:43,933 | INFO     | pipeline.clean |   stat not_identified_customer_rows       = 235151
+2026-12-12 23:31:43,933 | INFO     | pipeline.clean |   stat non_product_rows                   = 5674
+2026-12-12 23:31:43,933 | INFO     | pipeline.clean |   stat negative_price_rejected            = 5
+2026-12-12 23:31:43,934 | INFO     | pipeline.clean |   stat zero_price_rows                    = 6014
+2026-12-12 23:31:43,934 | INFO     | pipeline.clean |   stat rows_using_earlier_rate_date       = 133419
+2026-12-12 23:31:43,935 | INFO     | pipeline.clean |   stat weekend_rows                       = 133419
+2026-12-12 23:31:43,936 | INFO     | pipeline.clean |   stat unknown_country_rows               = 813
+2026-12-12 23:31:43,937 | INFO     | pipeline.clean |   stat rows_final                         = 1033031
+2026-12-12 23:31:43,938 | INFO     | pipeline.clean |   stat not_identified_customer_rows_kept  = 235146
+2026-12-12 23:31:43,938 | INFO     | pipeline.clean |   stat product_revenue_rows               = 1021370
+2026-12-12 23:31:43,939 | INFO     | pipeline.clean |   stat product_revenue_gbp                = 18932945.36
+2026-12-12 23:31:43,939 | INFO     | pipeline.clean |   stat product_revenue_usd                = 29888761.09
+2026-12-12 23:31:43,939 | INFO     | pipeline.clean |   stat distinct_identified_customers      = 5942
+2026-12-12 23:31:43,940 | INFO     | pipeline.clean |   stat writeoff_rows_with_price_gt_0      = 0
+2026-12-12 23:31:45,142 | INFO     | pipeline | === Part 3: Load into database ===
+2026-12-12 23:31:45,647 | INFO     | pipeline.load | Loading into sqlite:///C:\Users\5223 cew\Downloads\asm\asm\database\retail.db
+2026-12-12 23:32:14,177 | INFO     | pipeline.load | dim_country: 42 rows
+2026-12-12 23:32:14,373 | INFO     | pipeline.load | dim_customer: 5,943 rows
+2026-12-12 23:32:14,523 | INFO     | pipeline.load | dim_product: 5,131 rows
+2026-12-12 23:32:14,553 | INFO     | pipeline.load | dim_date: 604 rows
+2026-12-12 23:33:55,730 | INFO     | pipeline.load | fact_invoice_line: 1,033,031 rows
+2026-12-12 23:34:11,927 | INFO     | pipeline.load | data_quality_issue: 437,903 rows
+2026-12-12 23:34:13,427 | INFO     | pipeline | Pipeline finished in 209.6s.
+2026-12-12 23:34:16,948 | INFO     | pipeline | === Part 4: Starting API on http://127.0.0.1:8000 (docs: /docs) ===
+2026-12-12 23:34:17,135 | INFO     | uvicorn.error | Started server process [19020]
+2026-12-12 23:34:17,135 | INFO     | uvicorn.error | Waiting for application startup.
+2026-12-12 23:34:17,145 | INFO     | uvicorn.error | Application startup complete.
+2026-12-12 23:34:17,145 | INFO     | uvicorn.error | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-12 23:43:57,336 | INFO     | uvicorn.error | Shutting down
+2026-12-12 23:43:57,559 | INFO     | uvicorn.error | Finished server process [19020]
+2026-12-12 23:43:58,131 | ERROR    | uvicorn.error | Traceback (most recent call last):
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\uvicorn\_compat.py", line 60, in asyncio_run
+    return loop.run_until_complete(main)
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 636, in run_until_complete
+    self.run_forever()
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 603, in run_forever
+    self._run_once()
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1909, in _run_once
+    handle._run()
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\uvicorn\server.py", line 89, in serve
+    with self.capture_signals():
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 142, in __exit__
+    next(self.gen)
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\uvicorn\server.py", line 349, in capture_signals
+    signal.raise_signal(captured_signal)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\starlette\routing.py", line 661, in lifespan
+    await receive()
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\fastapi\telemetry\_runtime.py", line 214, in wrapped_receive
+    message = await receive()
+  File "C:\Users\5223 cew\Downloads\asm\asm\venv\lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+  File "C:\Users\5223 cew\AppData\Local\Programs\Python\Python310\lib\asyncio\queues.py", line 159, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-12-12 23:43:58,163 | INFO     | pipeline | API stopped.

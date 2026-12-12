@@ -1,0 +1,17 @@
+2026-12-13 00:21:13,366 | INFO     | pipeline | ======================================================================
+2026-12-13 00:21:13,367 | INFO     | pipeline | NEW RUN | log file: C:\Users\5223 cew\Downloads\asm\asm\log\pipeline_log_20261213_002113.log
+2026-12-13 00:21:19,822 | INFO     | pipeline | === Part 4: Starting API on http://127.0.0.1:8000 (docs: /docs) ===
+2026-12-13 00:21:19,995 | INFO     | uvicorn.error | Started server process [2968]
+2026-12-13 00:21:19,996 | INFO     | uvicorn.error | Waiting for application startup.
+2026-12-13 00:21:20,000 | INFO     | uvicorn.error | Application startup complete.
+2026-12-13 00:21:20,005 | INFO     | uvicorn.error | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-13 00:22:09,437 | INFO     | uvicorn.access | 127.0.0.1:53912 - "GET / HTTP/1.1" 307
+2026-12-13 00:22:09,480 | INFO     | uvicorn.access | 127.0.0.1:53912 - "GET /docs HTTP/1.1" 200
+2026-12-13 00:22:10,735 | INFO     | uvicorn.access | 127.0.0.1:53912 - "GET /openapi.json HTTP/1.1" 200
+2026-12-13 00:22:56,869 | INFO     | uvicorn.access | 127.0.0.1:53918 - "GET /kpis/monthly?start=2010-12&end=2010-12 HTTP/1.1" 200
+2026-12-13 00:22:57,001 | INFO     | uvicorn.access | 127.0.0.1:53918 - "GET /favicon.ico HTTP/1.1" 404
+2026-12-13 00:23:24,561 | INFO     | uvicorn.error | Shutting down
+2026-12-13 00:23:24,674 | INFO     | uvicorn.error | Waiting for application shutdown.
+2026-12-13 00:23:24,678 | INFO     | uvicorn.error | Application shutdown complete.
+2026-12-13 00:23:24,681 | INFO     | uvicorn.error | Finished server process [2968]
+2026-12-13 00:23:24,690 | INFO     | pipeline | API stopped.

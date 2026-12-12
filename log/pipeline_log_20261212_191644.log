@@ -1,0 +1,64 @@
+2026-12-12 19:16:44,974 | INFO     | pipeline | ======================================================================
+2026-12-12 19:16:44,975 | INFO     | pipeline | NEW RUN | log file: C:\Users\5223 cew\Downloads\asm\asm\log\pipeline_log_20261212_191644.log
+2026-12-12 19:16:49,558 | INFO     | pipeline | === Part 1: Load raw data ===
+2026-12-12 19:16:49,560 | INFO     | pipeline.extract | Directory ready: C:\Users\5223 cew\Downloads\asm\asm\data\raw
+2026-12-12 19:16:49,563 | WARNING  | pipeline.extract | Source C:\Users\5223 cew\Downloads\asm\asm\data\input\online_retail_II.csv not found; using archived copy C:\Users\5223 cew\Downloads\asm\asm\data\input\archive\online_retail_II.csv
+2026-12-12 19:16:49,565 | INFO     | pipeline.extract | Reading source file: C:\Users\5223 cew\Downloads\asm\asm\data\input\archive\online_retail_II.csv
+2026-12-12 19:16:52,068 | INFO     | pipeline.extract | Source rows: 1,067,371, columns: ['Invoice', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'Price', 'Customer ID', 'Country']
+2026-12-12 19:16:57,704 | INFO     | pipeline.extract | Raw file written: C:\Users\5223 cew\Downloads\asm\asm\data\raw\online_retail_data_20261212.csv
+2026-12-12 19:16:57,754 | INFO     | pipeline | === Part 2: Clean & Validate Data ===
+2026-12-12 19:16:57,754 | INFO     | pipeline.clean | Cleaning process start for C:\Users\5223 cew\Downloads\asm\asm\data\raw\online_retail_data_20261212.csv
+2026-12-12 19:16:57,758 | INFO     | pipeline.clean | Clean and stats directories ready
+2026-12-12 19:16:57,759 | INFO     | pipeline.clean | Raw Load data Reading
+2026-12-12 19:17:01,351 | INFO     | pipeline.clean | Rows loaded: 1,067,371
+2026-12-12 19:17:01,351 | INFO     | pipeline.clean | Duplicates Extraction Start
+2026-12-12 19:17:05,978 | INFO     | pipeline.clean | Exact duplicates removed: 34335 (audit: C:\Users\5223 cew\Downloads\asm\asm\data/stats/audit_removed_duplicates.csv)
+2026-12-12 19:17:05,981 | INFO     | pipeline.clean | Cancellations vs Stock write-offs Start
+2026-12-12 19:17:07,331 | INFO     | pipeline.clean | Blank Customer Id Identification Start
+2026-12-12 19:17:09,075 | INFO     | pipeline.clean | Non-Product Codes Process Start
+2026-12-12 19:17:10,081 | INFO     | pipeline.clean | Price Identification Start
+2026-12-12 19:17:11,927 | INFO     | pipeline.clean | Negative-price rows rejected: 5 (file: C:\Users\5223 cew\Downloads\asm\asm\data/stats/rejects_negative_price.csv)
+2026-12-12 19:17:13,135 | INFO     | pipeline.clean | Convert to dollars Start
+2026-12-12 19:17:16,186 | INFO     | pipeline.clean | Country / Region mapping Start
+2026-12-12 19:17:18,562 | INFO     | pipeline.clean | Final Cleaning and Validation Start
+2026-12-12 19:17:49,806 | INFO     | pipeline.clean | Clean file written: C:\Users\5223 cew\Downloads\asm\asm\data/clean/retail_clean.csv
+2026-12-12 19:17:49,832 | INFO     | pipeline.clean |   stat rows_loaded                        = 1067371
+2026-12-12 19:17:49,832 | INFO     | pipeline.clean |   stat duplicates_removed                 = 34335
+2026-12-12 19:17:49,833 | INFO     | pipeline.clean |   stat cancellation_rows                  = 19104
+2026-12-12 19:17:49,833 | INFO     | pipeline.clean |   stat cancellation_with_negative_qty     = 19103
+2026-12-12 19:17:49,834 | INFO     | pipeline.clean |   stat cancellation_with_positive_qty     = 1
+2026-12-12 19:17:49,834 | INFO     | pipeline.clean |   stat stock_writeoff_rows                = 3393
+2026-12-12 19:17:49,835 | INFO     | pipeline.clean |   stat negative_qty_total                 = 22496
+2026-12-12 19:17:49,836 | INFO     | pipeline.clean |   stat not_identified_customer_rows       = 235151
+2026-12-12 19:17:49,836 | INFO     | pipeline.clean |   stat non_product_rows                   = 5674
+2026-12-12 19:17:49,837 | INFO     | pipeline.clean |   stat negative_price_rejected            = 5
+2026-12-12 19:17:49,837 | INFO     | pipeline.clean |   stat zero_price_rows                    = 6014
+2026-12-12 19:17:49,838 | INFO     | pipeline.clean |   stat rows_using_earlier_rate_date       = 133419
+2026-12-12 19:17:49,838 | INFO     | pipeline.clean |   stat weekend_rows                       = 133419
+2026-12-12 19:17:49,838 | INFO     | pipeline.clean |   stat unknown_country_rows               = 813
+2026-12-12 19:17:49,838 | INFO     | pipeline.clean |   stat rows_final                         = 1033031
+2026-12-12 19:17:49,843 | INFO     | pipeline.clean |   stat not_identified_customer_rows_kept  = 235146
+2026-12-12 19:17:49,845 | INFO     | pipeline.clean |   stat product_revenue_rows               = 1021370
+2026-12-12 19:17:49,846 | INFO     | pipeline.clean |   stat product_revenue_gbp                = 18932945.36
+2026-12-12 19:17:49,846 | INFO     | pipeline.clean |   stat product_revenue_usd                = 29888761.09
+2026-12-12 19:17:49,847 | INFO     | pipeline.clean |   stat distinct_identified_customers      = 5942
+2026-12-12 19:17:49,848 | INFO     | pipeline.clean |   stat writeoff_rows_with_price_gt_0      = 0
+2026-12-12 19:17:51,921 | INFO     | pipeline | === Part 3: Load into database ===
+2026-12-12 19:17:52,785 | INFO     | pipeline.load | Loading into sqlite:///C:\Users\5223 cew\Downloads\asm\asm\database\retail.db
+2026-12-12 19:18:59,654 | INFO     | pipeline.load | dim_country: 42 rows
+2026-12-12 19:18:59,805 | INFO     | pipeline.load | dim_customer: 5,943 rows
+2026-12-12 19:18:59,921 | INFO     | pipeline.load | dim_product: 5,131 rows
+2026-12-12 19:18:59,965 | INFO     | pipeline.load | dim_date: 604 rows
+2026-12-12 19:21:00,406 | INFO     | pipeline.load | fact_invoice_line: 1,033,031 rows
+2026-12-12 19:21:14,291 | INFO     | pipeline.load | data_quality_issue: 437,903 rows
+2026-12-12 19:21:15,818 | INFO     | pipeline | Pipeline finished in 266.3s.
+2026-12-12 19:21:35,765 | INFO     | pipeline | === Part 4: Starting API on http://127.0.0.1:8000 (docs: /docs) ===
+2026-12-12 19:21:35,912 | INFO     | uvicorn.error | Started server process [11620]
+2026-12-12 19:21:35,913 | INFO     | uvicorn.error | Waiting for application startup.
+2026-12-12 19:21:35,913 | INFO     | uvicorn.error | Application startup complete.
+2026-12-12 19:21:35,913 | INFO     | uvicorn.error | Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-12 19:31:30,811 | INFO     | uvicorn.error | Shutting down
+2026-12-12 19:31:30,986 | INFO     | uvicorn.error | Waiting for application shutdown.
+2026-12-12 19:31:31,032 | INFO     | uvicorn.error | Application shutdown complete.
+2026-12-12 19:31:31,041 | INFO     | uvicorn.error | Finished server process [11620]
+2026-12-12 19:31:31,115 | INFO     | pipeline | API stopped.
